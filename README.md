@@ -46,6 +46,12 @@ Full-stack AI-native web developer with a **B.Ed TESL (Dean's List)** background
 
 <img src="https://img.shields.io/badge/Claude_Code-CLI-07090e?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Code CLI" />
 <img src="https://img.shields.io/badge/Claude_Code-Desktop-07090e?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Code Desktop" />
+<a href="https://usagemeter.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://usagemeter.app/api/badge/5wxt5q4pr6/tokens.svg?style=badge&amp;theme=github-dark">
+    <img alt="Claude Code tokens of the last 7 days, tracked with UsageMeter" src="https://usagemeter.app/api/badge/5wxt5q4pr6/tokens.svg?style=badge&amp;theme=github-light" height="20">
+  </picture>
+</a>
 
 </div>
 
@@ -67,6 +73,7 @@ Full-stack AI-native web developer with a **B.Ed TESL (Dean's List)** background
 <br/>
 <img src="https://img.shields.io/badge/Git-07090e?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub_Actions-07090e?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+
 
 </div>
 
